@@ -8,7 +8,7 @@ __pycache__/
 .venv-*/
 .ipynb_checkpoints/
 
-# Salidas regenerables de first-lab/tools/dump_notebook.py
-first-lab/analysis/
-first-lab/figures/
+# Salidas regenerables de labs/01-lean-network-challenge/tools/dump_notebook.py
+labs/01-lean-network-challenge/analysis/
+labs/01-lean-network-challenge/figures/
 *.tmp
